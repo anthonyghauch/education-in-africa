@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Education in Africa</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-light navbar-light"><a class="navbar-brand" href="#">Education in Africa</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-body" aria-controls="navbar-body" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navbar-body">
+        <ul class="navbar-nav mr-auto"></ul>
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#problem">1. The problem</a></li>
+          <li class="nav-item"><a class="nav-link" href="#progress">2. Progress</a></li>
+          <li class="nav-item"><a class="nav-link" href="#money">3. Money</a></li>
+          <li class="nav-item"><a class="nav-link" href="#other">4. Other factors</a></li>
+          <li class="nav-item"><a class="nav-link" href="#conclusion">5. Conclusion</a></li>
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Sources</a>
+            <div class="dropdown-menu"><a class="dropdown-item" href="https://data.worldbank.org/" target="_blank">World Bank</a><a class="dropdown-item" href="https://ourworldindata.org/grapher/school-completion" target="_blank">Our World in Data</a><a class="dropdown-item" href="https://ourworldindata.org/grapher/political-corruption-index" target="_blank">Corruption index</a>
+              <div class="dropdown-divider"></div><a class="dropdown-item" href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392" target="_blank">World Bank API</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <div class="container" id="bsr-wrapper">
+      <div class="jumbotron">
+        <h1 class="display-4">What drives education in Africa?</h1>
+        <p class="lead">In a lot of African countries, less than half of young people finish school. We wanted to see how far behind Africa is, if it is getting better, and what goes together with more kids finishing school.</p>
+        <hr class="my-4">
+        <p>This page is for students, teachers, NGOs and anyone who wants to see where education in Africa is behind and what could help. Hover over the charts to see each country.</p><a class="btn btn-primary btn-lg" href="#problem" role="button">Start the story</a>
+      </div>
+
+      <h2 id="problem" class="mt-5">1. The problem: Africa is far behind</h2>
+      <p>We measure education with the <b>school completion rate</b>: out of all the kids who should finish a level of school, the percent who actually finish it. We look at two levels: <b>upper secondary</b> (finishing high school) and <b>primary</b> (finishing primary school). Primary completion has more countries and more years, so we use it for most of the charts. Africa is behind at both levels.</p>
+
+      <h3 class="mt-4">Finishing high school around the world</h3>
+      <embed src="./chart1.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>Africa has the lowest upper secondary completion: the median African country is at 23%, against 81% for the rest of the world</li>
+        <li>26 countries are below 20%, and 22 of them are in Africa (the lowest is South Sudan with 2%)</li>
+        <li>the highest countries are South Korea (99%), Uzbekistan (99%) and Croatia (98%). In Africa, only Egypt is above 80% (88%)</li>
+      </ul>
+
+      <p class="mt-4">It's not only high school. Even for primary school, Africa is the region where the most children don't finish.</p>
+      <h3>Finishing primary school around the world</h3>
+      <embed src="./chart10.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>most of the world has high completion: half of the 165 countries are above 97%</li>
+        <li>only 7 countries are below 50%, and all 7 are in Africa</li>
+        <li>outside Africa, the lowest countries are Haiti (51%), Afghanistan (55%) and Pakistan (59%)</li>
+      </ul>
+
+      <p class="mt-4">If we group the countries by world region, Sub-Saharan Africa stands out.</p>
+      <h3>Primary completion by world region</h3>
+      <embed src="./chart12.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>Sub-Saharan Africa has a median of 72%, while every other region has a median above 93%</li>
+        <li>Sub-Saharan Africa also has the biggest spread, from 8% (South Sudan) to almost 100% (Mauritius)</li>
+        <li>Europe &amp; Central Asia and North America are almost all at 100%, their boxes are just flat lines</li>
+      </ul>
+
+      <h2 id="progress" class="mt-5">2. But it is getting better</h2>
+      <p>The good news: Africa is not stuck. Most countries are a lot better than in 2000.</p>
+
+      <h3 class="mt-4">Primary completion over time in 5 African countries</h3>
+      <embed src="./chart5.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>Ethiopia made the biggest jump, from 18% in 2000 to 65% in 2025</li>
+        <li>Mali also improved (19% to 50%), but half of its children still don't finish primary school</li>
+        <li>Nigeria barely moved (70% to 77%), while Egypt and South Africa started high and are now above 96%</li>
+      </ul>
+
+      <p class="mt-4">Africa is improving faster than the rest of the world, so the gap is closing, but it is still big.</p>
+      <h3>Average primary completion: Africa vs the rest of the world</h3>
+      <embed src="./chart11.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>Africa's average went from 44% in 2000 to 70% in 2025, a big improvement</li>
+        <li>the rest of the world went from 88% to 95%, so the gap went down from 44 points to 25 points</li>
+        <li>even today, Africa's average is still lower than where the rest of the world was in 2000</li>
+      </ul>
+
+      <h2 id="money" class="mt-5">3. Is it just money?</h2>
+      <p>The first thing we thought of was money: richer countries can pay for more schools. So we compared school completion with GDP per person and with how much countries spend on education.</p>
+
+      <h3 class="mt-4">GDP per person and finishing high school in Africa</h3>
+      <embed src="./chart2.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>richer countries tend to have higher completion: Egypt ($17,300 per person) is at 88% and Botswana ($17,700) at 65%</li>
+        <li>the poorest countries, Burundi, Central African Republic, Somalia and Mozambique (under $1,500 per person), are all below 11%</li>
+        <li>money is not everything: Equatorial Guinea ($13,800) is only at 9% and Gabon ($19,000) at 23%</li>
+      </ul>
+
+      <p class="mt-4">When we put Africa next to the rest of the world, money explains part of the gap, but not all of it.</p>
+      <h3>GDP per person and primary completion around the world</h3>
+      <embed src="./chart13.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>most African countries are on the left of the chart: the median African GDP per person is about $1,500, against about $13,000 for the rest of the world</li>
+        <li>at the same income, countries outside Africa often finish school more: Nepal and Myanmar (about $1,400 per person) are at 89%, while Mali and Uganda (about $1,100) are at 49% and 30%</li>
+        <li>the log scale on the x axis lets us see poor and rich countries on the same chart</li>
+      </ul>
+
+      <p class="mt-4">Maybe it's not how rich a country is, but how much it puts into education?</p>
+      <h3>Education spending and primary completion in Africa</h3>
+      <embed src="./chart6.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>countries that spend more of their GDP on education tend to have higher completion, but the points are very spread out</li>
+        <li>spending is not enough on its own: Mozambique spends 6% of its GDP but only 47% finish, while Congo spends 2.7% and reaches 91%</li>
+        <li>Namibia spends the most (9.4% of GDP) and reaches 85%. Somalia shows almost 0%, which is probably missing or badly reported data</li>
+      </ul>
+
+      <h3 class="mt-4">Average education spending by world region</h3>
+      <embed src="./chart14.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>Sub-Saharan Africa spends on average 3.6% of its GDP on education, the second lowest of all regions</li>
+        <li>East Asia &amp; Pacific spends the most (5.2%), followed by Europe &amp; Central Asia (4.5%)</li>
+        <li>North America looks lowest, but only 2 countries had data for 2022, so it is not a fair comparison</li>
+      </ul>
+      <p>So money helps, but it doesn't explain everything. Some rich countries do badly, and some countries that spend little do well. So what else matters?</p>
+
+      <h2 id="other" class="mt-5">4. What else goes with finishing school?</h2>
+      <p>We looked at things that change a child's daily life: having electricity at home, how many kids are in each class, teen pregnancy, and if girls and boys have the same chances. We also looked at corruption.</p>
+
+      <h3 class="mt-4">Access to electricity and primary completion in Africa</h3>
+      <embed src="./chart8.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>this is one of the strongest links in our data: countries with more electricity have higher completion</li>
+        <li>South Sudan (5% with electricity), Chad (13%) and Central African Republic (18%) are all below 40% completion</li>
+        <li>Algeria, Egypt, Morocco and Tunisia all have 100% electricity, and they are all above 83% completion</li>
+      </ul>
+
+      <p class="mt-4">Inside the school, the number of pupils each teacher has also matters.</p>
+      <h3>Pupils per teacher and primary completion in Africa</h3>
+      <embed src="./chart9.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>the more pupils each teacher has, the lower the completion: the points go down from left to right</li>
+        <li>Tunisia (17 pupils per teacher) and Mauritius (18) are both above 93%</li>
+        <li>Rwanda (58 pupils per teacher) and Mozambique (52) are below 50%. Liberia is an exception: few pupils per teacher (22) but only 29% completion</li>
+      </ul>
+
+      <p class="mt-4">For girls, having a baby young often means leaving school.</p>
+      <h3>Teen pregnancy and finishing high school in Africa</h3>
+      <embed src="./chart4.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>the more teenage girls have babies, the lower the completion: the points go down from left to right</li>
+        <li>the 4 countries with the most teen births (Central African Republic, Equatorial Guinea, Mozambique, Niger: more than 140 births per 1,000 girls) are all below 9% completion</li>
+        <li>Algeria (9 births per 1,000) and Mauritius (19 per 1,000) have some of the highest completion (49% and 54%)</li>
+      </ul>
+
+      <p class="mt-4">But in primary school, girls are not the ones falling behind.</p>
+      <h3>Girls vs boys: primary completion in African countries</h3>
+      <embed src="./chart7.html" type="text/html" height="700" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>in 17 of the 27 African countries with data, girls finish primary school more than boys</li>
+        <li>the biggest gap is in Senegal: 72% of girls finish, against 52% of boys</li>
+        <li>boys are ahead in a few countries like Cameroon and DR Congo (about 6 points), and in Mali and Niger fewer than half of both girls and boys finish</li>
+      </ul>
+
+      <p class="mt-4">Last, we checked if the countries with the most corruption are the ones where the fewest kids finish school.</p>
+      <h3>Political corruption and finishing high school in Africa</h3>
+      <embed src="./chart3.html" type="text/html" height="1000" width="1000" />
+      <p>insights:</p>
+      <ul>
+        <li>the 5 countries with the lowest completion (South Sudan 2%, Niger 5%, Central African Republic 6%, Chad 7%, Zimbabwe 8%) all have a corruption index above 0.59</li>
+        <li>Botswana is the least corrupt country here (0.20) and has one of the highest completions (65%)</li>
+        <li>corruption doesn't explain everything: Egypt (0.73) is at the top with 88%, while Tanzania has low corruption (0.33) but only 9%</li>
+      </ul>
+
+      <h2 id="conclusion" class="mt-5">5. Conclusion</h2>
+      <p>Africa is the most behind region in the world for school completion, both for primary school and for high school. It is getting better fast: the gap with the rest of the world went from 44 points in 2000 to 25 points today.</p>
+      <p>Money helps, but it is not the whole story. Some rich countries like Equatorial Guinea and Gabon have very low completion, and some countries that spend little on education do well. The clearest links in our data are with daily life: countries with more electricity, fewer pupils per teacher and fewer teen pregnancies have more kids finishing school.</p>
+      <p>Our charts show what goes together with school completion, not what causes it. But they point to things that could help: bringing electricity to more homes, hiring more teachers, and helping teenage girls stay in school.</p>
+    </div>
+    <footer class="bg-dark text-light pt-5 pb-2 px-5 mt-5">
+      <div class="row">
+        <div class="col-md-3">
+          <h2 class="mb-1">Education in Africa</h2>
+          <p class="mb-3"><small><em>Principles of Computing, Fall 2026</em></small></p>
+          <p> Anthony Ghauch <br> Fabius Imena <br> University of Notre Dame </p>
+        </div>
+        <div class="col-md-4">
+          <h5>Data sources</h5>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item py-1 bg-transparent border-0"><a href="https://data.worldbank.org/" target="_blank">World Bank</a></li>
+            <li class="list-group-item py-1 bg-transparent border-0"><a href="https://ourworldindata.org/grapher/school-completion" target="_blank">Our World in Data: school completion</a></li>
+            <li class="list-group-item py-1 bg-transparent border-0"><a href="https://ourworldindata.org/grapher/political-corruption-index" target="_blank">Our World in Data: corruption index</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>The story</h5>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item py-1 bg-transparent border-0"><a href="#problem">1. The problem</a></li>
+            <li class="list-group-item py-1 bg-transparent border-0"><a href="#progress">2. But it is getting better</a></li>
+            <li class="list-group-item py-1 bg-transparent border-0"><a href="#money">3. Is it just money?</a></li>
+            <li class="list-group-item py-1 bg-transparent border-0"><a href="#other">4. What else goes with finishing school?</a></li>
+            <li class="list-group-item py-1 bg-transparent border-0"><a href="#conclusion">5. Conclusion</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <div class="row mt-4">
+        <div class="col-sm-6">
+          <p>Copyright © 2026 Education in Africa</p>
+        </div>
+        <div class="col-sm-6">
+          <ul class="list-inline text-sm-center text-md-right">
+            <li class="list-inline-item"><a href="#problem">Start</a></li>
+            <li class="list-inline-item"><a href="#conclusion">Conclusion</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
